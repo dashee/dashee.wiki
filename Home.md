@@ -2,7 +2,7 @@ Dashee provides a control framework for autonomous remote control vehicles. You 
 
 If you want to start building your own project, follow our [Getting Started with Dashee](./wiki/Getting-Started) guide. We test our code on the following [Hardware](./wiki/Hardware) and, we also keep this page up-to-date. If you are setup and ready to go, follow our [Installing Dashee](./wiki/Installing-server-programs) guide to get yourself live. We are constantly building and developing new frameworks, if you spot a bug notify us on our [Issues page](https://github.com/dashee-bot/dashee/issues). We are also looking for an active community to help us build, if you are interested contact us using the issues page.
 
-Patches and code comments are most welcome. So get forking and post issues
+Patches and code comments are most welcome. So get forking!
 
 ###Table of contents
  - [Getting started](./wiki/Getting-Started)
