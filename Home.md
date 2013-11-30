@@ -16,4 +16,3 @@ Patches and code comments are most welcome. So get forking and post issues
  - [Troubleshooting](./wiki/Troubleshooting)
  - [Contributing](./wiki/Contributing)
  - [Code style guideline](./wiki/Code-Style-Guideline)
- - 
