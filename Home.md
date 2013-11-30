@@ -5,15 +5,15 @@ If you want to start building your own project, follow our [Getting Started with
 Patches and code comments are most welcome. So get forking and post issues
 
 ###Table of contents
- - [Getting started](./Getting-Started)
- - [Server](./Server)
-   - [Assemble hardware](./Assemble-Hardware)
-   - [Installing server programs](./Install-Server-Programs)
- - [Client](./Client)
-   - [Android](./Android)
-   - [Playstation 3 Controller](./Playstation-3-Controller)
-   - [Mixing your own](./Mixing-Your-Own)
- - [Troubleshooting](./Troubleshooting)
- - [Contributing](./Contributing)
- - [Code style guideline](./Code style guideline)
+ - [Getting started](./wiki/Getting-Started)
+ - [Server](./wiki/Server)
+   - [Assemble hardware](./wiki/Assemble-Hardware)
+   - [Installing server programs](./wiki/Install-Server-Programs)
+ - [Client](./wiki/Client)
+   - [Android](./wiki/Android)
+   - [Playstation 3 Controller](./wiki/Playstation-3-Controller)
+   - [Mixing your own](./wiki/Mixing-Your-Own)
+ - [Troubleshooting](./wiki/Troubleshooting)
+ - [Contributing](./wiki/Contributing)
+ - [Code style guideline](./wiki/Code-Style-Guideline)
  - 
