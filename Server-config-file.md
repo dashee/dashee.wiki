@@ -100,10 +100,9 @@ Each quad copter type `X`, `H` or `+` has 4 motors `m1`, `m2`, `m3` and `m4`. Th
  * **vehicle-multirotor-quad-m1, vehicle-multirotor-quad-m2, vehicle-multirotor-quad-m3 or vehicle-multirotor-quad-m4** - The value represent the channel each motor represents. Default is set to start from 0 for `m1` and go to 3 for `m4`
     
     vehicle-multirotor-quad-m1=0
-     vehicle-multirotor-quad-m2=1
-     vehicle-multirotor-quad-m3=2
-     vehicle-multirotor-quad-m4=3
-
+    vehicle-multirotor-quad-m2=1
+    vehicle-multirotor-quad-m3=2
+    vehicle-multirotor-quad-m4=3
 ----
 
 ##Other notes
