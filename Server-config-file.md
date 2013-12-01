@@ -11,16 +11,10 @@ An example of all possible values can be found at https://github.com/dashee-bot/
 
 ##Command line options
  * `port <number>` - The port number.
- * `verbosity <number>` - The verbosity value.
- * `timeout <number>` - Number of seconds to timeout by.
- * `timeoutM <number>` - Number of miliseconds to timeout by.
+ * `verbosity <number>`, `-v`, `-v[v]+` - The verbosity value.
  * `servo <filepath>` - The servo file path
  * `servotype [1|2|3]` - The servo type to run
- * `channel01-target-default <number>` - Set the default value of the channel 
-when it is loaded, usefull for when you want to kill acceleration on startup.
- * `channel01-target-fallback <number>` - Set the channel fallback value.
- * `channel01-target-fallbackEnabled <number>` - Enable the fallback for the 
-given channel.
+ * --config <filepath> - The configuration file to load
 
 ##Config file
 The config file can take key value pairs represented in the format of `key='value'`. The value can be of string represented by quotes or a number without any quotes. Certain values are strong typed. For example passing a string to `timeout='not valid'` will not start the program. Values such as `key=my non quoted value` can be used, but it is recommended to use quotes for strings and no quotes for numeric type values.
