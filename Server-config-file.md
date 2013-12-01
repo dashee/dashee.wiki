@@ -78,8 +78,8 @@ These sets of options are used to represent the state of the Vehicle on boot up.
     vehicle-throttle-fallback=128
 
  * **vehicle-type** - A string value which represent the type of vehicle the program represent, Currently we only support Car and MultiRotoarQuadX. More will be added soon. The value is defaulted to Car and is represented by a string.
- * **vehicle-pitch, vehicle-roll, vehicle-yaw, vehicle-throttle** - Sets the default values of each control. The default set by the system is 0
- * **vehicle-pitch-fallback, vehicle-roll-fallback, vehicle-yaw-fallback, vehicle-throttle-fallback** - These values are used by the server to set the system values in a given fallback mode. Example server stopped receiving communication.
+ * **vehicle-pitch**, **vehicle-roll**, **vehicle-yaw** and **vehicle-throttle** - Sets the default values of each control. The default set by the system is 0
+ * **vehicle-pitch-fallback**, **vehicle-roll-fallback** and **vehicle-yaw-fallback**, **vehicle-throttle-fallback** - These values are used by the server to set the system values in a given fallback mode. Example server stopped receiving communication.
 
 ---
 
@@ -102,7 +102,7 @@ Each quad copter type `X`, `H` or `+` has 4 motors `m1`, `m2`, `m3` and `m4`. Th
     vehicle-multirotor-quad-m3=2
     vehicle-multirotor-quad-m4=3
 
- * **vehicle-multirotor-quad-m1, vehicle-multirotor-quad-m2, vehicle-multirotor-quad-m3 or vehicle-multirotor-quad-m4** - The value represent the channel each motor represents. Default is set to start from 0 for `m1` and go to 3 for `m4`.
+ * **vehicle-multirotor-quad-m1**, **vehicle-multirotor-quad-m2**, **vehicle-multirotor-quad-m3** or **vehicle-multirotor-quad-m4** - The value represent the channel each motor represents. Default is set to start from 0 for `m1` and go to 3 for `m4`.
 
 
 
