@@ -10,11 +10,11 @@ parameter. For example:
 An example of all possible values can be found at https://github.com/dashee-bot/dashee/blob/master/server/files/examples/servod.conf.
 
 ##Command line options
- * `port <number>` - The port number.
- * `verbosity <number>`, `-v`, `-v[v]+` - The verbosity value.
- * `servo <filepath>` - The servo file path
- * `servotype [1|2|3]` - The servo type to run
- * --config <filepath> - The configuration file to load
+ * `port <number>` The port number.
+ * `verbosity <number>`, `-v`, `-v[v]+` The verbosity value.
+ * `servo <filepath>` The servo file path
+ * `servotype [1|2|3]` The servo type to run
+ * `--config <filepath>` The configuration file to load
 
 ##Config file
 The config file can take key value pairs represented in the format of `key='value'`. The value can be of string represented by quotes or a number without any quotes. Certain values are strong typed. For example passing a string to `timeout='not valid'` will not start the program. Values such as `key=my non quoted value` can be used, but it is recommended to use quotes for strings and no quotes for numeric type values.
