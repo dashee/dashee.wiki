@@ -1,4 +1,4 @@
  - [Getting started](./Getting-Started)
- - [Installing](./Installing)
+ - **[Installing](./Installing)**
  - [Configuration File](./Server-config-file)
  - [Using Docker](./Docker)
