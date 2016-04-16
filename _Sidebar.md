@@ -1,2 +1,3 @@
  - [Getting started](./Getting-Started)
  - [Building](./Building)
+ - [Configuration File](./Server-config-file)
