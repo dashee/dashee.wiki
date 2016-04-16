@@ -20,13 +20,13 @@ Inside your downloaded src file or svn checkout build by running:
 
 *you can use `-s` to suppress build output*
 
-To run the program try:
+# Running
 
     bin/servo
 
 *For commandline options please refer to our [servod.conf](./servod.conf) page*
 
-##Running the servoboard without the Pololu board
+## Debugging without hardware
 For testing purposes or in the case where the board is not available, the servod program can work on a binary file. To create this binary file manually you can use the following:
 
     make binfile
@@ -35,9 +35,9 @@ The above will generated a folder `data` and inside this folder will exist a fil
 
 To run the controller using the file use:
 
-    bin/servo --servotype 2 --servo data/Servo.bin
+    bin/servo --config=files/examples/servod-dummy.conf
 
-##Running the server in the background.
+## `bin/servo` as a daemon
 
 To run the program in the background, try using the daemon version of the server program. A `servod` program will be built by using `make all` to start your server try
 
@@ -45,7 +45,7 @@ To run the program in the background, try using the daemon version of the server
 
 *Note its better to try `bin/servo -vvvvvvv` once just to ensure all is working before continuing*
 
-##Installing the program to your system
+# Installing the program to your system
 
 Before you begin note that the installation process has only been tested on the Raspberry Pi wheezy debian distribution.
 
@@ -53,8 +53,8 @@ To install try:
 
     make install
 
-###Troubleshooting
-For debugging its better to enable `verbosity` there are two ways of doing this
+# Troubleshooting
+For debugging it's better to enable `verbosity` there are two ways of doing this
 
     bin/servo --verbosity 5
     bin/servo --vvvv
