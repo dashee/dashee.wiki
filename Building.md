@@ -6,17 +6,11 @@ The dashee server is designed to use make as a building tool below highlights so
  * `make clean`: Clean all files
  * `make install`: Install the server to 
 
-#Installing required packages before building.
-
-Before you can build in debug mode you are required to install libcppunit-dev which provides development header files for CPPUnit. We use CPPUnit to ensure the system is a 100% before a debug version can be built. You can find out more about CPPUnit at their official site http://sourceforge.net/apps/mediawiki/cppunit/
+# Dependencies
 
 If you are using debian you can run
 
-    apt-get install libcppunit-dev
-
-Other packages which the program build uses are listed below:
-
-    doxygen tar gzip
+    apt-get install make g++ libcppunit-dev doxygen tar gzip
 
 #Building the Program
 
